@@ -1,0 +1,13 @@
+intervention,effectiveness_pct,net_benefit_millions
+ac_access_5pct,2.0,7041.0078275092865
+ac_access_5pct,5.0,21352.5195687732
+ac_access_5pct,10.0,45205.039137546366
+cooling_centers,2.0,8741.007827509287
+cooling_centers,5.0,23052.5195687732
+cooling_centers,10.0,46905.039137546366
+tree_canopy,2.0,8341.007827509287
+tree_canopy,5.0,22652.5195687732
+tree_canopy,10.0,46505.039137546366
+early_warning,2.0,9391.007827509287
+early_warning,5.0,23702.5195687732
+early_warning,10.0,47555.039137546366

@@ -1,0 +1,49 @@
+{
+  "forecast": {
+    "train_end_year": 2023,
+    "validation_years": [],
+    "forecast_end_year": 2035,
+    "monte_carlo_paths": 10000,
+    "monte_carlo_percentiles": [
+      5,
+      95
+    ]
+  },
+  "vsl": {
+    "low": 9000000,
+    "central": 13600000,
+    "high": 18000000
+  },
+  "healthcare": {
+    "cost_per_hospitalization": 18500,
+    "hospitalizations_per_death": 4.0
+  },
+  "productivity": {
+    "working_age_fraction": 0.62,
+    "avg_annual_earnings": 55000,
+    "discount_rate": 0.03,
+    "years_of_lost_earnings": 15
+  },
+  "interventions": {
+    "ac_access_5pct": {
+      "cost_millions": 2500,
+      "annual": true,
+      "effectiveness": 0.05
+    },
+    "cooling_centers": {
+      "cost_millions": 800,
+      "annual": true,
+      "effectiveness": 0.12
+    },
+    "tree_canopy": {
+      "cost_millions": 1200,
+      "annual": true,
+      "effectiveness": 0.08
+    },
+    "early_warning": {
+      "cost_millions": 150,
+      "annual": true,
+      "effectiveness": 0.15
+    }
+  }
+}

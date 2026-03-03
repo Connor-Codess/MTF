@@ -1,0 +1,3 @@
+# Copy the _files folder here (or its contents: output.png, Day-By-Day.png, House_Analysis.png, Error.png, regression_house.png)
+# From: Downloads/Indoor Heat Risk in Non‑Air‑Conditioned Homes_ A Physics‑Based Temperature Prediction Model_files/
+# Then run: python scripts/copy_indoor_heat_figures.py

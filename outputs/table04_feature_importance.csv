@@ -1,0 +1,10 @@
+feature,importance
+acs_imputed_pre2014,0.0
+pct_no_hi_missing,0.0
+pct_no_hi,0.0005155170636147455
+pct_renters,0.0030518610165995996
+log_population,0.013011650685637654
+poverty_rate,0.04169502010516542
+pct_age_65_plus,0.12448706052170319
+pct_housing_pre1980,0.12494071553768422
+median_household_income,0.17768842148675115

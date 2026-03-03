@@ -1,0 +1,24 @@
+# Large data files (exceed GitHub 100MB limit)
+data/raw/mort_*.zip
+data/raw/tl_us_county.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+.eggs/
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/

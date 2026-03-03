@@ -1,0 +1,18 @@
+# County-Level Heatwave Mortality Risk - Data Pipeline
+# Python 3.10+
+
+pandas>=2.0.0
+requests>=2.28.0
+pyarrow>=12.0.0
+
+# EDA & Classification (scripts/build_eda_classification.py)
+matplotlib>=3.5.0
+geopandas>=0.12.0
+scikit-learn>=1.0.0
+scipy>=1.9.0
+
+# Optional: for reading TIGER shapefile DBF (otherwise uses Census county list)
+dbfread>=2.0.0
+
+# Forecasting & Economics (scripts/build_forecast_economics.py)
+statsmodels>=0.14.0

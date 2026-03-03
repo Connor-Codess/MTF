@@ -1,0 +1,3 @@
+model,roc_auc,tn,fp,fn,tp
+Logistic Regression,0.9971199966656487,4779,1,759,4160
+Random Forest,0.9886086398824132,4732,48,964,3955

@@ -1,0 +1,316 @@
+2026-03-02 08:47:21,116 | INFO | Step 1/5: Skip ACS (--skip-acs)
+2026-03-02 08:47:21,754 | INFO | Step 2/5: Download county shapefile / FIPS
+2026-03-02 08:47:21,755 | INFO | Downloading TIGER county shapefile from https://www2.census.gov/geo/tiger/TIGER2023/COUNTY/tl_2023_us_county.zip
+2026-03-02 08:47:28,966 | INFO | Saved to /Users/connorbrady/MTF/data/raw/tl_us_county.zip
+2026-03-02 08:47:28,970 | INFO | dbfread not installed; using Census county reference file instead
+2026-03-02 08:48:07,546 | WARNING | Failed to fetch https://www2.census.gov/geo/docs/reference/codes2023/national_county2023.txt: HTTP Error 404: Not Found
+2026-03-02 08:48:07,835 | INFO | Saved county FIPS reference to /Users/connorbrady/MTF/data/interim/county_fips_reference.csv
+2026-03-02 08:48:07,836 | INFO | Step 3/5: Build ACS features
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2014_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2015_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2016_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2017_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2018_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2019_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2020_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2021_county.parquet
+2026-03-02 08:48:07,837 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2022_county.parquet
+2026-03-02 08:48:08,071 | INFO | Saved ACS features to /Users/connorbrady/MTF/data/interim/acs_features_panel.parquet (42055 rows)
+2026-03-02 08:48:08,072 | INFO | Step 4/5: Build mortality targets
+2026-03-02 08:48:08,072 | WARNING | CDC mortality file not found at /Users/connorbrady/MTF/data/raw/cdc_wonder_heat_deaths.csv
+2026-03-02 08:48:08,072 | INFO | Create a placeholder or export from CDC WONDER: 
+2026-03-02 08:48:08,072 | INFO |   1. Go to https://wonder.cdc.gov/mcd-icd10.html
+2026-03-02 08:48:08,072 | INFO |   2. Query by County, Year; underlying cause X30, T67 (heat)
+2026-03-02 08:48:08,072 | INFO |   3. Export and save as /Users/connorbrady/MTF/data/raw/cdc_wonder_heat_deaths.csv
+2026-03-02 08:48:08,074 | INFO | Saved county-year targets to /Users/connorbrady/MTF/data/interim/county_year_targets.parquet (0 rows)
+2026-03-02 08:48:08,075 | INFO | Step 5/5: Merge final panel
+2026-03-02 08:48:08,430 | INFO | Saved panel: /Users/connorbrady/MTF/data/processed/county_heatwave_panel.parquet (42055 rows), /Users/connorbrady/MTF/data/processed/county_heatwave_panel.csv
+2026-03-02 08:48:08,430 | INFO | Data dictionary: /Users/connorbrady/MTF/data/processed/data_dictionary.md
+2026-03-02 08:48:08,431 | INFO | Pipeline complete.
+2026-03-02 08:48:17,753 | INFO | Step 1/5: Skip ACS (--skip-acs)
+2026-03-02 08:48:18,136 | INFO | Step 2/5: Download county shapefile / FIPS
+2026-03-02 08:48:18,136 | INFO | Skipping shapefile download (file exists, use --force to re-download)
+2026-03-02 08:48:18,136 | INFO | dbfread not installed; using Census county reference file instead
+2026-03-02 08:49:08,701 | WARNING | Failed to fetch https://www2.census.gov/geo/docs/reference/codes2023/national_county2023.txt: HTTP Error 404: Not Found
+2026-03-02 08:49:09,054 | INFO | Saved county FIPS reference to /Users/connorbrady/MTF/data/interim/county_fips_reference.csv
+2026-03-02 08:49:09,056 | INFO | Step 3/5: Build ACS features
+2026-03-02 08:49:09,056 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2014_county.parquet
+2026-03-02 08:49:09,056 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2015_county.parquet
+2026-03-02 08:49:09,056 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2016_county.parquet
+2026-03-02 08:49:09,056 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2017_county.parquet
+2026-03-02 08:49:09,056 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2018_county.parquet
+2026-03-02 08:49:09,056 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2019_county.parquet
+2026-03-02 08:49:09,057 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2020_county.parquet
+2026-03-02 08:49:09,057 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2021_county.parquet
+2026-03-02 08:49:09,057 | WARNING | ACS file not found: /Users/connorbrady/MTF/data/raw/acs_2022_county.parquet
+2026-03-02 08:49:09,209 | INFO | Saved ACS features to /Users/connorbrady/MTF/data/interim/acs_features_panel.parquet (42055 rows)
+2026-03-02 08:49:09,210 | INFO | Step 4/5: Build mortality targets
+2026-03-02 08:49:09,210 | WARNING | CDC mortality file not found at /Users/connorbrady/MTF/data/raw/cdc_wonder_heat_deaths.csv
+2026-03-02 08:49:09,210 | INFO | Create a placeholder or export from CDC WONDER: 
+2026-03-02 08:49:09,210 | INFO |   1. Go to https://wonder.cdc.gov/mcd-icd10.html
+2026-03-02 08:49:09,210 | INFO |   2. Query by County, Year; underlying cause X30, T67 (heat)
+2026-03-02 08:49:09,210 | INFO |   3. Export and save as /Users/connorbrady/MTF/data/raw/cdc_wonder_heat_deaths.csv
+2026-03-02 08:49:09,212 | INFO | Saved county-year targets to /Users/connorbrady/MTF/data/interim/county_year_targets.parquet (0 rows)
+2026-03-02 08:49:09,212 | INFO | Step 5/5: Merge final panel
+2026-03-02 08:49:09,397 | INFO | Saved panel: /Users/connorbrady/MTF/data/processed/county_heatwave_panel.parquet (42055 rows), /Users/connorbrady/MTF/data/processed/county_heatwave_panel.csv
+2026-03-02 08:49:09,397 | INFO | Data dictionary: /Users/connorbrady/MTF/data/processed/data_dictionary.md
+2026-03-02 08:49:09,398 | INFO | Pipeline complete.
+2026-03-02 09:33:03,408 | INFO | Step 1/5: Download ACS
+2026-03-02 09:33:03,408 | INFO | Fetching ACS 2014 for all counties (chunk 1/2)
+2026-03-02 09:33:13,416 | INFO | Fetching ACS 2014 for all counties (chunk 2/2)
+2026-03-02 09:33:13,787 | ERROR | Failed to download ACS 2014: 400 Client Error:  for url: https://api.census.gov/data/2014/acs/acs5?get=B27001_005E%2CB27001_008E%2CB27001_011E%2CB27001_014E%2CB27001_017E%2CB27001_020E%2CB27001_023E%2CB27001_026E%2CB27001_029E%2CB27001_032E%2CB27001_035E%2CB27001_038E%2CB27001_041E%2CB27001_044E%2CB27001_047E%2CB27001_050E%2CB27001_053E%2CB27001_056E%2CB25034_010E%2CB25034_011E&for=county%3A%2A&in=state%3A%2A
+Traceback (most recent call last):
+  File "/Users/connorbrady/MTF/src/download_acs.py", line 184, in download_acs
+    df = fetch_acs_year(year)
+  File "/Users/connorbrady/MTF/src/download_acs.py", line 95, in fetch_acs_year
+    df2 = _fetch(_ACS_CHUNK2)
+  File "/Users/connorbrady/MTF/src/download_acs.py", line 87, in _fetch
+    resp.raise_for_status()
+  File "/Users/connorbrady/ai-env/lib/python3.9/site-packages/requests/models.py", line 1026, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error:  for url: https://api.census.gov/data/2014/acs/acs5?get=B27001_005E%2CB27001_008E%2CB27001_011E%2CB27001_014E%2CB27001_017E%2CB27001_020E%2CB27001_023E%2CB27001_026E%2CB27001_029E%2CB27001_032E%2CB27001_035E%2CB27001_038E%2CB27001_041E%2CB27001_044E%2CB27001_047E%2CB27001_050E%2CB27001_053E%2CB27001_056E%2CB25034_010E%2CB25034_011E&for=county%3A%2A&in=state%3A%2A
+2026-03-02 09:33:22,877 | INFO | Step 1/5: Download ACS
+2026-03-02 09:33:22,878 | INFO | Fetching ACS 2014 for all counties (chunk 1/2)
+2026-03-02 09:33:29,992 | INFO | Fetching ACS 2014 for all counties (chunk 2/2)
+2026-03-02 09:33:30,158 | WARNING | Chunk 2 failed for 2014 (vars may differ by year): 400 Client Error:  for url: https://api.census.gov/data/2014/acs/acs5?get=B27001_005E%2CB27001_008E%2CB27001_011E%2CB27001_014E%2CB27001_017E%2CB27001_020E%2CB27001_023E%2CB27001_026E%2CB27001_029E%2CB27001_032E%2CB27001_035E%2CB27001_038E%2CB27001_041E%2CB27001_044E%2CB27001_047E%2CB27001_050E%2CB27001_053E%2CB27001_056E%2CB25034_010E%2CB25034_011E&for=county%3A%2A&in=state%3A%2A. Using chunk 1 only.
+2026-03-02 09:33:30,282 | INFO | Saved ACS 2014 to /Users/connorbrady/MTF/data/raw/acs_2014_county.parquet
+2026-03-02 09:33:30,282 | INFO | Fetching ACS 2015 for all counties (chunk 1/2)
+2026-03-02 09:33:37,054 | INFO | Fetching ACS 2015 for all counties (chunk 2/2)
+2026-03-02 09:33:45,616 | INFO | Saved ACS 2015 to /Users/connorbrady/MTF/data/raw/acs_2015_county.parquet
+2026-03-02 09:33:45,617 | INFO | Fetching ACS 2016 for all counties (chunk 1/2)
+2026-03-02 09:33:54,240 | INFO | Fetching ACS 2016 for all counties (chunk 2/2)
+2026-03-02 09:33:56,656 | INFO | Saved ACS 2016 to /Users/connorbrady/MTF/data/raw/acs_2016_county.parquet
+2026-03-02 09:33:56,657 | INFO | Fetching ACS 2017 for all counties (chunk 1/2)
+2026-03-02 09:34:04,378 | INFO | Fetching ACS 2017 for all counties (chunk 2/2)
+2026-03-02 09:34:08,421 | INFO | Saved ACS 2017 to /Users/connorbrady/MTF/data/raw/acs_2017_county.parquet
+2026-03-02 09:34:08,422 | INFO | Fetching ACS 2018 for all counties (chunk 1/2)
+2026-03-02 09:34:14,846 | INFO | Fetching ACS 2018 for all counties (chunk 2/2)
+2026-03-02 09:34:23,376 | INFO | Saved ACS 2018 to /Users/connorbrady/MTF/data/raw/acs_2018_county.parquet
+2026-03-02 09:34:23,376 | INFO | Fetching ACS 2019 for all counties (chunk 1/2)
+2026-03-02 09:34:31,496 | INFO | Fetching ACS 2019 for all counties (chunk 2/2)
+2026-03-02 09:34:36,656 | INFO | Saved ACS 2019 to /Users/connorbrady/MTF/data/raw/acs_2019_county.parquet
+2026-03-02 09:34:36,656 | INFO | Fetching ACS 2020 for all counties (chunk 1/2)
+2026-03-02 09:34:41,889 | INFO | Fetching ACS 2020 for all counties (chunk 2/2)
+2026-03-02 09:34:47,342 | INFO | Saved ACS 2020 to /Users/connorbrady/MTF/data/raw/acs_2020_county.parquet
+2026-03-02 09:34:47,342 | INFO | Fetching ACS 2021 for all counties (chunk 1/2)
+2026-03-02 09:34:52,466 | INFO | Fetching ACS 2021 for all counties (chunk 2/2)
+2026-03-02 09:34:57,431 | INFO | Saved ACS 2021 to /Users/connorbrady/MTF/data/raw/acs_2021_county.parquet
+2026-03-02 09:34:57,431 | INFO | Fetching ACS 2022 for all counties (chunk 1/2)
+2026-03-02 09:35:00,733 | INFO | Fetching ACS 2022 for all counties (chunk 2/2)
+2026-03-02 09:35:04,838 | INFO | Saved ACS 2022 to /Users/connorbrady/MTF/data/raw/acs_2022_county.parquet
+2026-03-02 09:35:04,846 | INFO | Step 1b: Download population from Census FTP
+2026-03-02 09:35:04,847 | INFO | Downloading Census population from https://www2.census.gov/programs-surveys/popest/datasets/2020-2022/counties/totals/co-est2022-alldata.csv
+2026-03-02 09:35:05,458 | INFO | Saved to /Users/connorbrady/MTF/data/raw/census_population_county.csv
+2026-03-02 09:35:05,652 | INFO | Saved population county-year to /Users/connorbrady/MTF/data/interim/population_county_year.parquet (9432 rows)
+2026-03-02 09:35:05,654 | INFO | Step 2/5: Download county shapefile / FIPS
+2026-03-02 09:35:05,654 | INFO | Skipping shapefile download (file exists, use --force to re-download)
+2026-03-02 09:35:05,655 | INFO | dbfread not installed; using Census county reference file instead
+2026-03-02 09:35:05,890 | INFO | Saved county FIPS reference to /Users/connorbrady/MTF/data/interim/county_fips_reference.csv
+2026-03-02 09:35:05,891 | INFO | Step 3/5: Build ACS features
+2026-03-02 09:35:15,508 | INFO | Step 1/5: Skip ACS (--skip-acs)
+2026-03-02 09:35:16,294 | INFO | Step 1b: Download population from Census FTP
+2026-03-02 09:35:16,295 | INFO | Population file exists, skipping (use --force to re-download)
+2026-03-02 09:35:16,515 | INFO | Saved population county-year to /Users/connorbrady/MTF/data/interim/population_county_year.parquet (9432 rows)
+2026-03-02 09:35:16,515 | INFO | Step 2/5: Download county shapefile / FIPS
+2026-03-02 09:35:16,516 | INFO | Skipping shapefile download (file exists, use --force to re-download)
+2026-03-02 09:35:16,516 | INFO | dbfread not installed; using Census county reference file instead
+2026-03-02 09:35:16,691 | INFO | Saved county FIPS reference to /Users/connorbrady/MTF/data/interim/county_fips_reference.csv
+2026-03-02 09:35:16,693 | INFO | Step 3/5: Build ACS features
+2026-03-02 09:35:16,880 | INFO | Saved ACS features to /Users/connorbrady/MTF/data/interim/acs_features_panel.parquet (42029 rows)
+2026-03-02 09:35:16,884 | INFO | Step 4: Build mortality targets
+2026-03-02 09:35:16,884 | WARNING | No CDC or NCHS mortality data. Run: python -m src.download_mortality_nchs
+2026-03-02 09:35:16,887 | INFO | Saved county-year targets to /Users/connorbrady/MTF/data/interim/county_year_targets.parquet (0 rows)
+2026-03-02 09:35:16,889 | INFO | Step 5/5: Merge final panel
+2026-03-02 09:35:17,532 | INFO | Saved panel: /Users/connorbrady/MTF/data/processed/county_heatwave_panel.parquet (42029 rows), /Users/connorbrady/MTF/data/processed/county_heatwave_panel.csv
+2026-03-02 09:35:17,532 | INFO | Data dictionary: /Users/connorbrady/MTF/data/processed/data_dictionary.md
+2026-03-02 09:35:17,533 | INFO | Pipeline complete.
+3. Features
+features: 42029 rows
+4. Targets
+targets: 0 rows
+5. Panel
+done. /Users/connorbrady/MTF/data/processed/county_heatwave_panel.csv
+Pipeline complete.
+1. ACS
+ACS 2014 exists, skip
+ACS 2015 exists, skip
+ACS 2016 exists, skip
+ACS 2017 exists, skip
+ACS 2018 exists, skip
+ACS 2019 exists, skip
+ACS 2020 exists, skip
+ACS 2021 exists, skip
+ACS 2022 exists, skip
+2. FIPS ref
+FIPS ref exists, skip
+3. Features
+features: 42029 rows
+4. Targets
+targets: 0 rows
+5. Panel
+done. /Users/connorbrady/MTF/data/processed/county_heatwave_panel.csv
+Pipeline complete.
+3. Features
+features: 42029 rows
+4. Targets
+targets: 0 rows
+5. Panel
+done. /Users/connorbrady/MTF/data/processed/county_heatwave_panel.csv
+Pipeline complete.
+1. ACS
+ACS 2014 exists, skip
+ACS 2015 exists, skip
+ACS 2016 exists, skip
+ACS 2017 exists, skip
+ACS 2018 exists, skip
+ACS 2019 exists, skip
+ACS 2020 exists, skip
+ACS 2021 exists, skip
+ACS 2022 exists, skip
+2. FIPS ref
+FIPS ref exists, skip
+3. Features
+features: 42029 rows
+4a. NCHS
+downloading mort2018us.zip (~100MB)...
+downloading mort2019us.zip (~100MB)...
+downloading mort2020us.zip (~100MB)...
+3. Features
+features: 42029 rows
+4a. NCHS
+downloading mort2021us.zip...
+mort 2021 exists
+downloading mort2022us.zip (~100MB)...
+3. Features
+features: 42029 rows
+4. Targets
+5. Merge & output
+6. QA check
+Pipeline complete.
+3. Features
+features: 42029 rows
+4. Targets
+5. Merge & output
+Pipeline complete.
+3. Features
+features: 42029 rows
+4. Targets
+5. Merge & output
+Pipeline complete.
+downloading mort2023us.zip...
+mort 2023 exists
+1. ACS
+ACS 2014 exists
+ACS 2015 exists
+ACS 2016 exists
+ACS 2017 exists
+ACS 2018 exists
+ACS 2019 exists
+ACS 2020 exists
+ACS 2021 exists
+ACS 2022 exists
+1b. Pop FTP
+pop file exists
+2. FIPS ref
+FIPS ref exists
+3. Features
+features: 42029 rows
+4a. NCHS
+1. ACS
+ACS 2014 exists
+ACS 2015 exists
+ACS 2016 exists
+ACS 2017 exists
+ACS 2018 exists
+ACS 2019 exists
+ACS 2020 exists
+ACS 2021 exists
+ACS 2022 exists
+1b. Pop FTP
+pop file exists
+2. FIPS ref
+FIPS ref exists
+3. Features
+features: 42029 rows
+4. Targets
+5. Merge & output
+6. QA check
+Pipeline complete.
+1. ACS
+ACS 2014 exists
+ACS 2015 exists
+ACS 2016 exists
+ACS 2017 exists
+ACS 2018 exists
+ACS 2019 exists
+ACS 2020 exists
+ACS 2021 exists
+ACS 2022 exists
+1b. Pop FTP
+pop file exists
+2. FIPS ref
+FIPS ref exists
+3. Features
+features: 42029 rows
+4a. NCHS
+NCHS 2018: no txt in zip
+NCHS 2019: no txt in zip
+NCHS 2020: no txt in zip
+NCHS 2021: no txt in zip
+NCHS 2022: no txt in zip
+NCHS 2023: no txt in zip
+no heat deaths parsed
+4. Targets
+5. Merge & output
+Pipeline complete.
+1. ACS
+ACS 2014 exists
+ACS 2015 exists
+ACS 2016 exists
+ACS 2017 exists
+ACS 2018 exists
+ACS 2019 exists
+ACS 2020 exists
+ACS 2021 exists
+ACS 2022 exists
+1b. Pop FTP
+pop file exists
+2. FIPS ref
+FIPS ref exists
+3. Features
+features: 42029 rows
+4a. NCHS
+NCHS 2019: no txt in zip
+NCHS 2020: no txt in zip
+NCHS 2022: no txt in zip
+NCHS 2023: no txt in zip
+wrote /Users/connorbrady/MTF/data/interim/county_year_targets_nchs.parquet
+4. Targets
+5. Merge & output
+Pipeline complete.
+1. ACS
+ACS 2014 exists
+ACS 2015 exists
+ACS 2016 exists
+ACS 2017 exists
+ACS 2018 exists
+ACS 2019 exists
+ACS 2020 exists
+ACS 2021 exists
+ACS 2022 exists
+1b. Pop FTP
+pop file exists
+2. FIPS ref
+FIPS ref exists
+3. Features
+features: 42029 rows
+4a. NCHS
+NCHS 2019: no txt in zip
+NCHS 2020: no txt in zip
+NCHS 2022: no txt in zip
+NCHS 2023: no txt in zip
+wrote /Users/connorbrady/MTF/data/interim/county_year_targets_nchs.parquet
+4. Targets
+5. Merge & output
+6. QA check
+Pipeline complete.
